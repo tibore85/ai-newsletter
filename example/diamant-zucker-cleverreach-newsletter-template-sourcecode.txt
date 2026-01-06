@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html
+  lang="de"
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:v="urn:schemas-microsoft-com:vml"
+  xmlns:o="urn:schemas-microsoft-com:office:office"
+>
+  <head><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'>
+    
+    <!--[if !mso]><!-->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!--<![endif]-->
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style  type="text/css" hash="4d1bd037a1c9c3ba337f73162c24b4cc">
+      #outlook a {
+        padding: 0;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+        -mso-line-height-rule: exactly;
+      }
+      table,
+      td {
+        border-collapse: collapse;
+        mso-table-lspace: 0pt;
+        mso-table-rspace: 0pt;
+      }
+      img {
+        border: 0;
+        height: auto;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+        -ms-interpolation-mode: bicubic;
+      }
+      p {
+        display: block;
+        margin: 13px 0;
+      }
+    </style>
+    <!--[if mso]>
+      <noscript>
+        <xml>
+          <o:OfficeDocumentSettings>
+            <o:AllowPNG />
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+          </o:OfficeDocumentSettings>
+        </xml>
+      </noscript>
+    <![endif]-->
+    <!--[if lte mso 11]>
+      <style  type="text/css">
+        .mj-outlook-group-fix {
+          width: 100% !important;
+        }
+      </style>
+    <![endif]-->
+
+    <style  hash="5b8a80a3f1ae8a6a6ff06a428e5a832c">
+      @font-face {
+        font-family: "handwritten"; /* Gewünschter Name */
+        src: url("https://www.diamant-zucker.de/ResourcePackages/diamant/assets/fonts/misses-webfont.woff2")
+          format("woff2");
+        /* für moderne Browser */
+      }
+
+      @font-face {
+        font-family: "BrandonGrotesque"; /* Gewünschter Name */
+        src: url("https://www.diamant-zucker.de/ResourcePackages/diamant/assets/fonts/brandon_grotesque/5579736/35047f82-b9af-4502-8087-5a4bc612f8cb.woff2")
+          format("woff2");
+        /* für moderne Browser */
+      }
+
+      @font-face {
+        font-family: "BrandonGrotesqueBold"; /* Gewünschter Name */
+        src: url("https://www.diamant-zucker.de/ResourcePackages/diamant/assets/fonts/brandon_grotesque/5579743/bdbe3c16-f5d8-4a1f-a01f-8f48fa14fc9a.woff2")
+          format("woff2");
+        /* für moderne Browser */
+      }
+    </style>
+    <style  hash="655c1fe1a39dc62d395da37d3fb18b1f">
+      /* @title Text
+   @group General
+   @order 1 */
+      .cr-text {
+        font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif;
+        -mso-line-height-rule: exactly;
+        font-size: 15px;
+        line-height: 150%;
+        font-weight: normal;
+        letter-spacing: inherit;
+      }
+      h1 {
+        font-family: BrandonGrotesqueBold, Trebuchet MS, geneva, sans-serif;
+        font-size: 32px;
+        line-height: 120%;
+        font-weight: normal;
+        letter-spacing: inherit;
+        -mso-line-height-rule: exactly;
+      }
+      .cr-text-bold {
+        font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif;
+        -mso-line-height-rule: exactly;
+        font-size: 20px;
+        line-height: 200%;
+        font-weight: normal;
+        letter-spacing: inherit;
+      }
+    </style>
+
+    <!--#template version="2.0" css-to-inline="true"#-->
+
+    <meta
+      property="cr:title"
+      content="Newsletter mit Titelstory und Liste (kleine Teaser-Bilder links)"
+    />
+    <meta
+      property="cr:description"
+      content="Nutzen Sie diese Vorlage, um Ihren Empfängern einen Newsletter mit einer Titelstory zu senden. Weitere Beiträge finden sich darunter als Liste mit kleinen, links ausgerichteten Teaser-Bildern. Fügen Sie weitere Beiträge einfach mit Hilfe der vorgefertigten Template-Elemente auf der rechten Seite im Editor hinzu."
+    />
+    <meta
+      property="cr:tags"
+      content="v3,Empfehlung,News,Blog,Liste,Hero-Bild,Call-to-Action,text-bild-ausgewogen,Theming"
+    />
+    <meta property="cr:date" content="2024-08-06T06:48:52.588Z" />
+    <meta property="cr:version" content="1.7" />
+
+    <meta property="cr:lang" content="de_DE" />
+    <meta property="cr:type" content="email" />
+
+    <style data="cr/theme">
+/*
+$color-Main_background: #F1F5F7;
+$color-Outer_text: #0F3579;
+$color-Content_background: #FFFFFF;
+$color-Text: #0F3579;
+$color-Background_misc: #cccccc;
+$color-Links: #FFFFFF;
+$slider-Maximum_width: 600px;
+
+    .bgcolor-1 { background-color: $color-Main_background; } 
+    .bgcolor-1-outlook { background-color: $color-Main_background; } 
+    .color-1 { color: $color-Outer_text; } 
+    .bgcolor-2 { background-color: $color-Content_background; } 
+    .bgcolor-2-outlook { background-color: $color-Content_background; } 
+    .color-2 { color: $color-Text; } 
+    .aux-color-1 { color: $color-Background_misc; } 
+    .aux-bgcolor-1 { background-color: $color-Background_misc; } 
+    .aux-color-2 { color: $color-Links; } 
+    .aux-bgcolor-2 { background-color: $color-Links; } 
+    body { background-color: $color-Main_background; } 
+    a {color: $color-Links;}
+    .cr-maxwidth {max-width: $slider-Maximum_width;}
+  color: #082137;
+ */
+    .bgcolor-1 { background-color: #F1F5F7; } 
+    .bgcolor-1-outlook { background-color: #F1F5F7; } 
+    .color-1 { color: #0F3579; } 
+    .bgcolor-2 { background-color: #FFFFFF; } 
+    .bgcolor-2-outlook { background-color: #FFFFFF; } 
+    .color-2 { color: #0F3579; } 
+    .aux-color-1 { color: #cccccc; } 
+    .aux-bgcolor-1 { background-color: #cccccc; } 
+    .aux-color-2 { color: #FFFFFF; } 
+    .aux-bgcolor-2 { background-color: #FFFFFF; } 
+    body { background-color: #F1F5F7; } 
+    a {color: #FFFFFF;}
+    .cr-maxwidth {max-width: 600px;}
+  color: #082137;
+ </style>
+
+    <!--[if lte mso 11]>
+      <style  type="text/css">
+        .cr-outlook-group-fix {
+          width: 100% !important;
+        }
+      </style>
+    <![endif]-->
+
+    <style  type="text/css" hash="8f9f8d31302a7fa52faff5aa102105a5">
+      @media only screen and (min-width: 480px) {
+        .cr-column-20 {
+          width: 20% !important;
+          max-width: 20%;
+        }
+        .cr-column-25 {
+          width: 25% !important;
+          max-width: 25%;
+        }
+        .cr-column-33 {
+          width: 33% !important;
+          max-width: 33%;
+        }
+        .cr-column-50 {
+          width: 50% !important;
+          max-width: 50%;
+        }
+        .cr-column-66 {
+          width: 66% !important;
+          max-width: 66%;
+        }
+      }
+    </style>
+    <style  media="screen and (min-width:480px)" hash="6d2c4552a4538dea1aa2223b55f169cc">
+      .moz-text-html .cr-column-20 {
+        width: 20% !important;
+        max-width: 20%;
+      }
+      .moz-text-html .cr-column-25 {
+        width: 25% !important;
+        max-width: 25%;
+      }
+      .moz-text-html .cr-column-33 {
+        width: 33% !important;
+        max-width: 33%;
+      }
+      .moz-text-html .cr-column-50 {
+        width: 50% !important;
+        max-width: 50%;
+      }
+      .moz-text-html .cr-column-66 {
+        width: 66% !important;
+        max-width: 66%;
+      }
+    </style>
+    <style  hash="39ecbcf2ebf27047e142cd975e5850c3">
+      /* @title Text
+   @group Text
+   @order 1 */
+      .cr-text {
+        font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif;
+        mso-line-height-rule: exactly;
+        font-size: 15px;
+        line-height: 150%;
+      }
+    </style>
+
+    <style  hash="4fafc203d730611baa594428d8523b34">
+      @media (max-width: 600px) {
+        img {
+          max-width: 100% !important;
+          /* height: auto !important;
+        max-height: 100% !important; */
+        }
+      }
+    </style>
+    <meta charset="UTF-8" />
+
+    <style  type="text/css" hash="f78b9d78d8f185452f415a7869044032">
+      @media only screen and (min-width: 480px) {
+        .cr-column-per-33 {
+          width: 33% !important;
+          max-width: 33%;
+        }
+        .cr-column-per-66 {
+          width: 66% !important;
+          max-width: 66%;
+        }
+        .cr-column-per-50 {
+          width: 50% !important;
+          max-width: 50%;
+        }
+      }
+    </style>
+    <style data-source="autogenerated google-fixes">
+u + #body a { color: #FFFFFF; }
+u + #body { margin: 0;
+        padding: 0;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+        -mso-line-height-rule: exactly;background-color: #F1F5F7; }
+</style>
+
+    <style  hash="6b4c9efc6ba4db1f1250125fbe2bd123">
+      /* @title  Mobile view padding
+                @group Images
+                @order 1 */
+      @media (max-width: 600px) {
+        .cr-image {
+          padding: 20px !important;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .cr-image img {
+          width: 100% !important;
+          height: 100% !important;
+          display: inline !important;
+        }
+      }
+    </style>
+  
+
+
+<meta name="robots" content="noindex,nofollow">
+
+
+<meta name="robots" content="noindex,nofollow">
+
+
+<meta name="robots" content="noindex,nofollow">
+
+
+<meta name="robots" content="noindex,nofollow">
+
+
+<meta name="robots" content="noindex,nofollow">
+
+
+<meta name="robots" content="noindex,nofollow">
+
+
+<meta name="robots" content="noindex,nofollow">
+
+
+<meta name="robots" content="noindex,nofollow">
+
+
+<meta name="robots" content="noindex,nofollow">
+</head>
+  <body
+    id="body"
+    style="background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;;background-color: #F1F5F7; ;;; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; background-color: #f1f5f7; word-spacing: normal; "
+  >
+<div class="bgcolor-1" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7;" lang="de"><!--#loop#-->   <!--#loopitem#--><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;max-width: 600px; background-color: transparent; width: 100%;" class="cr-maxwidth bgcolor-2" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="cr-text color-1" data-name="undefined" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;color: #0F3579; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 14px; padding: 10px 20px; text-align: center;" data-style="padding:inherit;padding:inherit;color:inherit;" data-limit-to="padding,color"><!--#online_version custom="true"#-->
+<div>Wird diese Nachricht nicht richtig dargestellt, klicke bitte <a href="https://395496.seu2.cleverreach.com/m/[MAILING_ID]/[HASH]" style="color: #FFFFFF; ;;;color: #0F3579;"><strong>hier</strong></a></div>
+<!--#/online_version#--></td>
+</tr>
+</tbody>
+</table>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table><!--#/loopitem#--> <!-- ------------------------------------------------------ --><!-- Top-Story -->  <!--#loopitem name="Titelstory"#--><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;max-width: 600px; background-color: #ffffff; width: 100%;" class="cr-maxwidth bgcolor-2" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class=" " data-name="Image" style="padding: 0px;" data-style="padding:inherit; " data-limit-to="padding"><!--#image xforcepx="true" nodesign="true"#-->
+<table cellpadding="0" cellspacing="0" style="width: 100%; border: 0px; padding: 0px; margin: 0px;">
+<tbody>
+<tr>
+<td align="center" style="text-align: center; line-height: 0px;"><a href="https://s3-eu-west-1.amazonaws.com/files.crsend.com/395000/395496/templates/" target="_blank" style="color: #FFFFFF; ;;;color: #1155cc; display: inline-block; line-height: 0px; pointer-events: none;" title="Platzhalter" rel="noopener"> <img src="https://files.crsend.com/395000/395496/images/Header_CM/Header_2025_01_30_Community-Mailing_Valentinstag_A_1.jpg" width="100%" alt="Platzhalter" style="display: inline; height: auto;" align="" height="319" /> </a></td>
+</tr>
+</tbody>
+</table>
+<!--#/image#--></td>
+</tr>
+</tbody>
+</table>
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="h1 color-2" data-name="Text" style="color: #0F3579; ;;;color: #082137; padding: 20px 20px; text-align: center;" data-style="padding:inherit;padding:inherit;color:inherit;" data-limit-to="padding,color"><!--#html#-->
+<h1 style="text-align: center;"><span style="color: #0f3579; -mso-line-height-rule: exactly; display: block;">... und es hat <br><span style="color: #cd0923; -mso-line-height-rule: exactly; display: block;">ZOOOOM gemacht!</span></span></h1>
+<p class="cr-text color-2" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;color: #082137; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; -mso-line-height-rule: exactly; text-align: center;"><span style="color: #0f3579; font-size: 15px;"><br>Hallo {FNAME},</span><br><span style="color: #0f3579; font-size: 15px;">was frisch Verliebte mit Vorliebe tun? Immer und immer wieder diesen einen </span><span style="color: #0f3579; font-size: 15px; letter-spacing: inherit; word-spacing: normal;">magischen Moment feiern, in dem der Funke übersprang! 💥Tatsächlich: </span><span style="color: #0f3579; font-size: 15px; letter-spacing: inherit; word-spacing: normal;">Ein kleines Wunder, oder? Sich gemeinsam daran zu erinnern, tut einfach JEDEM Paar gut! 💘 </span></p>
+<p class="cr-text color-2" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;color: #082137; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; -mso-line-height-rule: exactly; text-align: center;"><span style="color: #0f3579; font-size: 15px;">Wie du dafür kleine, romantische Genussmomente schaffst? </span><span style="color: #0f3579; font-size: 15px; letter-spacing: inherit; word-spacing: normal;">Folgende Ideen funktionieren mit Sicherheit – übrigens nicht nur am Valentinstag! 😜</span></p>
+<!--#/html#--></td>
+</tr>
+</tbody>
+</table>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table><!--#/loopitem#--> <!--#loopitem#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;max-width: 600px; background-color: #ffffff; width: 100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="" style="padding: 10px 20px;" data-style="padding:inherit;" data-name="Button"><!--#button text="Click me!"#-->
+<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse: separate; line-height: 100%;" class="cred-button">
+<tbody>
+<tr>
+<td align="center" bgcolor="#0F3579" role="presentation" style="border: none; border-radius: 17px; cursor: auto; padding: 10px 25px; background: #0f3579;" valign="middle"><a href="https://www.diamant-zucker.de/community/partytime" style="color: #FFFFFF; ;;;font-family: inherit; font-weight: bold; font-size: 15px; font-family: BrandonGrotesque, Trebuchet MS, geneva, san-serif; display: inline-block; background: #0f3579; line-height: 120%; margin: 0; text-decoration: none; text-transform: none; mso-padding-alt: 0px; border-radius: 17px;" target="_blank" rel="noopener">Ab in die Community</a></td>
+</tr>
+</tbody>
+</table>
+<!--#/button#--></td>
+</tr>
+</tbody>
+</table>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#/loopitem#-->  <!--#loopitem#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;max-width: 600px; background-color: #ffffff; width: 100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="" style="margin: 0px;" data-style="padding:inherit;" data-name="Divider"><!--#divider padding="40px" width="85%" align="center" height="2px" color="#888888"#-->
+<table width="100%" class="cred-divider-container" cellpadding="0" cellspacing="0" border="0">
+<tbody>
+<tr>
+<td>
+<table class="cred-divider" border="0" cellpadding="0" cellspacing="0" width="85%" align="center">
+<tbody>
+<tr>
+<td class="cred-divider-spacer" style="font-size: 0px; line-height: 0px;" height="10"></td>
+</tr>
+<tr>
+<td class="cred-divider-line" valign="top" height="1" style="height: 1px; font-size: 0px; line-height: 0px; background: #ffffff;"><!--[if gte mso 15
+                                                  ]>&nbsp;<!
+                                                [endif]--></td>
+</tr>
+<tr>
+<td class="cred-divider-spacer" style="font-size: 0px; line-height: 0px;" height="10"></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!--#/divider#--></td>
+</tr>
+</tbody>
+</table>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#/loopitem#--> <!--#loopitem#--><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; " class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+            <tbody><tr>
+                <td style="font-size: 0px; ">
+                    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+                    <div class="cr-maxwidth" style="max-width: 600px; ;;;margin:0px auto;">
+
+                        <table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;background-color:#77b828;width:100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+                            <tbody>
+                            <tr>
+                                <td style="direction:ltr;font-size:0px;text-align:center;">
+                                    <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+                                    
+        <!--[if mso]><td style="width: 50%; vertical-align: top"><![endif]-->
+        <div class="cr-column-per-50 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+            <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%">
+                <tbody>
+                <tr>
+                    <td align="left" style="font-size:0px;word-break:break-word;">
+                        
+    <!--#stacks#-->
+    
+      <!--#stack-entry description="Image"#-->
+      
+        
+    
+      
+        
+
+    
+      <table cellspacing="0" cellpadding="0" width="100%"><tbody><tr><td class="editable" style="padding:10px 20px;" data-style="padding:inherit;" data-name="Image">
+        <!--#image nodesign="true"#--><table cellpadding="0" cellspacing="0" style="width:100%;border:0px;padding:0px;margin:0px;"><tbody><tr><td align="center" style="text-align: center; line-height: 0px;"><a target="_blank" title="" href="" style="color: #FFFFFF; ;;;pointer-events: none; user-select: none;"><img src="https://s3-eu-west-1.amazonaws.com/files.crsend.com/395000/395496/images/Images_CM/lebkuchenhaus-pinata-dekorieren.jpg" width="100%" style="display: inline; height: auto;" align="" height="260"></a></td></tr></tbody></table><!--#/image#-->
+      </td></tr></tbody></table>
+    <!--#/stack-entry#-->
+    <!--#/stacks#-->
+    
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!--[if mso]></td><![endif]-->
+
+        <!--[if mso]><td style="width: 50%; vertical-align: top"><![endif]-->
+
+        <div class="cr-column-per-50 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+            <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%">
+                <tbody>
+                <tr>
+                    <td align="left" style="font-size:0px;word-break:break-word;">
+                        
+    <!--#stacks#-->
+    
+      <!--#stack-entry description="Text"#-->
+      
+        
+    
+        <table cellspacing="0" cellpadding="0" width="100%"><tbody><tr><td class="cr-text color-2 editable" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;padding:10px 20px;color:#FFFFFF;" data-style="padding:inherit;color:inherit;" data-name="Text">
+            <!--#html#--><div align="left"><strong><span style="color: #ffffff;">Rezept mit DIY-Anleitung:</span></strong><br><strong><span style="color: #ffffff;">MARMORIERTE MARSHMALLOW-HERZEN</span></strong></div><!--#/html#-->
+          </td></tr></tbody></table>
+       <!--#/stack-entry#-->
+      
+      <!--#stack-entry description="Text"#-->
+      
+        
+    
+        <table cellspacing="0" cellpadding="0" width="100%"><tbody><tr><td class="cr-text color-2 editable" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;padding:10px 20px;color:#FFFFFF;" data-style="padding:inherit;color:inherit;" data-name="Text">
+            <!--#html#--><div align="left">Liebe verschenken – gern auf süßen Vorrat: Wie du dieses Rezept richtig umsetzt, erfährst du in unserer Schritt-für-Schritt-Anleitung. Unter 'Downloads' findest du außerdem die passende Druckvorlage ...&nbsp;&nbsp;</div><!--#/html#-->
+          </td></tr></tbody></table>
+       <!--#/stack-entry#-->
+      
+        <!--#stack-entry description="Button"#-->
+        
+        
+    
+        <table cellspacing="0" cellpadding="0" width="100%"><tbody><tr><td class="editable" style="padding:10px 20px;" data-style="padding:inherit;" data-name="Button">
+        <!--#button text="Click me!"#-->
+			<table align="left" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse: separate; line-height: 100%; text-align: left;" class="cred-button" width="">
+			<tbody>
+				<tr>
+				<td align="" bgcolor="#FFFFFF" role="presentation" style="border: none; border-radius: 17px; cursor: auto; padding: 10px 25px; background: #ffffff;" valign="middle">
+					<a href="#" style="color: #FFFFFF; ;;;display:inline-block;background:#FFFFFF;color:#77b828;font-family:BrandonGrotesqueBold, Trebuchet MS, geneva, sans-serif;font-size:15px ;font-weight:bold;line-height:120%;margin:0;text-decoration:none;text-transform:none;mso-padding-alt:0px;border-radius:17px;" target="_blank">
+						Click me!
+					</a>
+				</td>
+				</tr>
+			</tbody>
+			</table>
+			<!--#/button#-->
+      </td></tr></tbody></table>
+  <!--#/stack-entry#-->
+  <!--#/stacks#-->
+    
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+        <!--[if mso]></td><![endif]-->
+        
+                                    <!--[if mso | IE]></td></tr></table><![endif]-->
+                                </td>
+                            </tr>
+                            </tbody>
+                        </table>
+
+                    </div>
+                    <!--[if mso | IE]></td></tr></table><![endif]-->
+
+                </td>
+            </tr>
+        </tbody></table><!--#/loopitem#-->  <!--#loopitem#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;max-width: 600px; background-color: #cd0923; width: 100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]--> <!--[if mso]><td style="width: 50%; vertical-align: top"><![endif]-->
+<div class="cr-column-per-50 mj-outlook-group-fix" style="font-size: 0px; text-align: left; direction: ltr; display: inline-block; vertical-align: top; width: 100%;">
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align: top;" width="100%">
+<tbody>
+<tr>
+<td align="left" style="font-size: 0px; word-break: break-word;">
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="editable" style="padding: 20px 20px 20px 20px;" data-style="padding:inherit;" data-name="Image"><!--#image name="image" nodesign="true"#-->
+<table cellpadding="0" cellspacing="0" style="width: 100%; border: 0px; padding: 0px; margin: 0px;">
+<tbody>
+<tr>
+<td align="center" style="text-align: center; line-height: 0px;"><a target="_blank" title="" href="https://www.diamant-zucker.de/community/downloads" style="color: #FFFFFF; ;;;pointer-events: auto;" rel="noopener"> <img src="https://files.crsend.com/395000/395496/images/eddytor/m_15920566/cdd2662db6105ee8fd443e4a20ffc459.png" width="260" style="display: inline; height: auto; width: 260px;" align="" height="260" /></a></td>
+</tr>
+</tbody>
+</table>
+<!--#/image#--></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso]></td><![endif]--> <!--[if mso]><td style="width: 50%; vertical-align: top"><![endif]-->
+<div class="cr-column-per-50 mj-outlook-group-fix" style="font-size: 0px; text-align: left; direction: ltr; display: inline-block; vertical-align: top; width: 100%;">
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align: center;" width="100%">
+<tbody>
+<tr>
+<td align="left" style="font-size: 0px; word-break: break-word;">
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="cr-text color-2 editable" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;padding: 10px 20px; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif;" data-style="padding:inherit;color:inherit;" data-name="Title"><!--#html name="title"#-->
+<h2 style="margin-bottom: 0;"><strong><span style="font-size: 15px; color: #ffffff; font-family: BrandonGrotesqueBold,                                                    Trebuchet MS, geneva,                                                    sans-serif; -mso-line-height-rule: exactly;">Rezept mit DIY-Anleitung:<br></span></strong><strong><span style="font-size: 15px; color: #ffffff; font-family: BrandonGrotesqueBold,                                                    Trebuchet MS, geneva,                                                    sans-serif; -mso-line-height-rule: exactly;">MARMORIERTE MARSHMALLOW-HERZEN</span></strong></h2>
+<!--#/html#--></td>
+</tr>
+</tbody>
+</table>
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="cr-text color-2 editable" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; padding: 5px 20px 10px 20px; -mso-line-height-rule: exactly;" data-style="padding:inherit;color:inherit;" data-name="Text"><!--#html name="description"#-->
+<div><span style="color: #ffffff;">Liebe verschenken – gern auf süßen Vorrat: Wie du dieses Rezept richtig umsetzt, erfährst du in unserer Schritt-für-Schritt-Anleitung. Unter 'Downloads' findest du außerdem die passende Druckvorlage ...  </span></div>
+<!--#/html#--></td>
+</tr>
+</tbody>
+</table>
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="cr-text color-2 editable" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;; color: #CD0923; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; -mso-line-height-rule: exactly; padding: 10px 20px 10px 20px;" data-style="padding:inherit;color:inherit;" data-name="Button"><!--#html name="url" mode="simple"#--><!--#button text="Click me!"#-->
+<table class="cred-button" style="border-collapse: separate; line-height: 100%;" role="presentation" border="0" cellspacing="0" cellpadding="0" align="left">
+<tbody>
+<tr>
+<td style="border: none; border-radius: 15px; cursor: auto; padding: 7px 15px; background: #ffffff;" role="presentation" align="left" valign="middle" bgcolor="#ffffff"><a style="color: #FFFFFF; ;;;color: #cd0923; display: inline-block; font-family: BrandonGrotesqueBold, Trebuchet MS, geneva, sans-serif; -mso-line-height-rule: exactly; font-size: 15px; font-weight: bold; line-height: 120%; margin: 0; text-decoration: none; text-transform: none; mso-padding-alt: 0px; border-radius: 15px;" href="https://www.diamant-zucker.de/community/partytime" target="_blank" rel="noopener">Gleich ausprobieren!</a></td>
+</tr>
+</tbody>
+</table>
+<!--#/html#--></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso]></td><![endif]--> <!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#/layout#--><!--#/loopitem#--> <!--#loopitem#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;max-width: 600px; background-color: #ffffff; width: 100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="" style="margin: 0px;" data-style="padding:inherit;" data-name="Divider"><!--#divider padding="40px" width="85%" align="center" height="2px" color="#888888"#-->
+<table width="100%" class="cred-divider-container" cellpadding="0" cellspacing="0" border="0">
+<tbody>
+<tr>
+<td>
+<table class="cred-divider" border="0" cellpadding="0" cellspacing="0" width="85%" align="center">
+<tbody>
+<tr>
+<td class="cred-divider-spacer" style="font-size: 0px; line-height: 0px;" height="10"></td>
+</tr>
+<tr>
+<td class="cred-divider-line" valign="top" height="1" style="height: 1px; font-size: 0px; line-height: 0px; background: #ffffff;"><!--[if gte mso 15
+                                                  ]>&nbsp;<!
+                                                [endif]--></td>
+</tr>
+<tr>
+<td class="cred-divider-spacer" style="font-size: 0px; line-height: 0px;" height="10"></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!--#/divider#--></td>
+</tr>
+</tbody>
+</table>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#/loopitem#-->  <!--#loopitem#--><!--#layout resource="default"#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="
+          background-color: #f1f5f7;
+          width: 100%;
+          table-layout: fixed;
+          -webkit-text-size-adjust: 100%;
+          -ms-text-size-adjust: 100%;
+        " class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+        <tbody>
+          <tr>
+            <td style="font-size: 0px">
+              <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+              <div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; max-width: 600px; margin: 0px auto">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" style="
+                    max-width: 600px;
+                    background-color: #ffffff;
+                    width: 100%;
+                  " class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+                  <tbody>
+                    <tr>
+                      <td style="
+                          direction: rtl;
+                          font-size: 0px;
+                          text-align: center;
+                        ">
+                        <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+
+                        <!--[if mso]><td style="width: 50%; vertical-align: top"><![endif]-->
+                        <div class="cr-column-per-50 mj-outlook-group-fix" style="
+                            font-size: 0px;
+                            text-align: left;
+                            direction: ltr;
+                            display: inline-block;
+                            vertical-align: top;
+                            width: 100%;
+                          ">
+                          <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align: top" width="100%">
+                            <tbody>
+                              <tr>
+                                <td align="left" style="font-size: 0px; word-break: break-word">
+                                  <table cellspacing="0" cellpadding="0" width="100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class="editable" style="padding: 20px 20px 20px 20px" data-style="padding:inherit;" data-name="Image">
+                                          <!--#image name="image" nodesign="true"#-->
+                                          <table cellpadding="0" cellspacing="0" style="
+                                              width: 100%;
+                                              border: 0px;
+                                              padding: 0px;
+                                              margin: 0px;
+                                            ">
+                                            <tbody>
+                                              <tr>
+                                                <td align="center" style="
+                                                    text-align: center;
+                                                    line-height: 0px;
+                                                  ">
+                                                  
+                                                </td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                          <a target="_blank" title="" href="https://www.diamant-zucker.de/alle-rezepte/backen/kekse/würzige-tassenkekse" style="color: #FFFFFF; ;;;pointer-events: auto"><img src="https://www.diamant-zucker.de/images/default-source/recipes/backen/26989-wuerzige_tassenkekse1d0afb51-d234-4fbd-bd03-cf379833fa95.jpg" width="260" data-resource="https://www.diamant-zucker.de/alle-rezepte/backen/kekse/würzige-tassenkekse" align="" style="display: inline; height: auto; width: 260px;" height="260"  ></a><!--#/image#-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+
+                        <!--[if mso]></td><![endif]-->
+
+                        <!--[if mso]><td style="width: 50%; vertical-align: top"><![endif]-->
+                        <div class="cr-column-per-50 mj-outlook-group-fix" style="
+                            font-size: 0px;
+                            text-align: left;
+                            direction: ltr;
+                            display: inline-block;
+                            vertical-align: top;
+                            width: 100%;
+                          ">
+                          <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align: top" width="100%">
+                            <tbody>
+                              <tr>
+                                <td align="left" style="font-size: 0px; word-break: break-word">
+                                  <table cellspacing="0" cellpadding="0" width="100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class="cr-text color-2 editable" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;; color: #0f3579; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; padding: 10px 20px; text-transform: uppercase; font-weight: bold; " data-style="padding:inherit;color:inherit;" data-name="Title">
+                                          <!--#html name="title"#-->Würzige Tassenkekse<!--#/html#-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                  <table cellspacing="0" cellpadding="0" width="100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class="cr-text color-2 editable custom-text-block" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; color: #0f3579; -mso-line-height-rule: exactly; padding: 5px 20px 10px 20px; " data-style="padding:inherit;color:inherit;" data-name="Text">
+                                          <!--#html name="description"#--><p>Süßer Blickfang am Heißgetränk: Die würzigen Tassenkekse aus Mürbeteig sind perfekt, wenn Gäste zum Adventskaffee kommen.</p><!--#/html#-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                  <table cellspacing="0" cellpadding="0" width="100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class="cr-text color-2 editable" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;; color: #082137; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; -mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; color: #082137; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; -mso-line-height-rule: exactly; font-size: 15px; padding: 10px 20px; " data-style="padding:inherit;color:inherit;" data-name="Button">
+                                          <!--#button text="Click me!"#-->
+<table class="cred-button" style="border-collapse: separate; line-height: 100%;" role="presentation" border="0" cellspacing="0" cellpadding="0" align="left">
+<tbody>
+<tr>
+<td style="border: none; border-radius: 15px; cursor: auto; padding: 7px 15px; background: #0f3579;" role="presentation" align="left" valign="middle" bgcolor="#0F3579"><!--#html name="url" mode="simple"#--><div><a style="color: #FFFFFF; ;;;color: #ffffff; display: inline-block; background: #0f3579; font-family: BrandonGrotesqueBold, Trebuchet MS, geneva, sans-serif; -mso-line-height-rule: exactly; font-size: 15px; font-weight: bold; line-height: 120%; margin: 0; text-decoration: none; text-transform: none; mso-padding-alt: 0px; border-radius: 15px;" href="https://www.diamant-zucker.de/alle-rezepte/backen/kekse/würzige-tassenkekse" target="_blank" rel="noopener" data-resource="https://www.diamant-zucker.de/alle-rezepte/backen/kekse/würzige-tassenkekse">Rezept ansehen</a></div><!--#/html#--></td>
+</tr>
+</tbody>
+</table><!--#/button#-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!--[if mso]></td><![endif]-->
+
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+  <!--#/layout#--><!--#/loopitem#-->     <!--#loopitem#--><!--#layout resource="default"#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="
+          background-color: #f1f5f7;
+          width: 100%;
+          table-layout: fixed;
+          -webkit-text-size-adjust: 100%;
+          -ms-text-size-adjust: 100%;
+        " class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+        <tbody>
+          <tr>
+            <td style="font-size: 0px">
+              <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+              <div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" style="
+                    max-width: 600px;
+                    background-color: #ffffff;
+                    width: 100%;
+                  " class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+                  <tbody>
+                    <tr>
+                      <td style="
+                          direction: ltr;
+                          font-size: 0px;
+                          text-align: center;
+                        ">
+                        <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+
+                        <!--[if mso]><td style="width: 50%; vertical-align: top"><![endif]-->
+                        <div class="cr-column-per-50 mj-outlook-group-fix" style="
+                            font-size: 0px;
+                            text-align: left;
+                            direction: ltr;
+                            display: inline-block;
+                            vertical-align: top;
+                            width: 100%;
+                          ">
+                          <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align: top" width="100%">
+                            <tbody>
+                              <tr>
+                                <td align="left" style="font-size: 0px; word-break: break-word">
+                                  <table cellspacing="0" cellpadding="0" width="100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class="editable" style="padding: 20px 20px 20px 20px" data-style="padding:inherit;" data-name="Image">
+                                          <!--#image name="image" nodesign="true"#-->
+                                          <table cellpadding="0" cellspacing="0" style="
+                                              width: 100%;
+                                              border: 0px;
+                                              padding: 0px;
+                                              margin: 0px;
+                                            ">
+                                            <tbody>
+                                              <tr>
+                                                <td align="center" style="
+                                                    text-align: center;
+                                                    line-height: 0px;
+                                                  ">
+                                                </td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                          <a target="_blank" title="" style="color: #FFFFFF; ;;;pointer-events: auto" href="https://www.diamant-zucker.de/alle-rezepte/getr%C3%A4nke-sirupe/alkoholhaltige-kaltgetr%C3%A4nke/maracuja-bowle"><img src="https://s3-eu-west-1.amazonaws.com/files.crsend.com/395000/395496/images/eddytor/m_15920566/1749e4fe0b25e3a7c627f99ccd8b7cab.png" width="260" data-resource="https://www.diamant-zucker.de/alle-rezepte/getränke-sirupe/alkoholhaltige-kaltgetränke/maracuja-bowle" align="" style="display: inline; height: auto; width: 260px;" height="260"  ></a><!--#/image#-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+
+                        <!--[if mso]></td><![endif]-->
+
+                        <!--[if mso]><td style="width: 50%; vertical-align: top"><![endif]-->
+
+                        <div class="cr-column-per-50 mj-outlook-group-fix" style="
+                            font-size: 0px;
+                            text-align: left;
+                            direction: ltr;
+                            display: inline-block;
+                            vertical-align: top;
+                            width: 100%;
+                          ">
+                          <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align: top" width="100%">
+                            <tbody>
+                              <tr>
+                                <td align="left" style="font-size: 0px; word-break: break-word">
+                                  <table cellspacing="0" cellpadding="0" width="100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class="cr-text color-2 editable" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;; color: #0f3579; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; padding: 10px 20px; text-transform: uppercase; font-weight: bold; " data-style="padding:inherit;color:inherit;" data-name="Title">
+                                          <!--#html name="title"#-->Maracuja-Bowle<!--#/html#-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                  <table cellspacing="0" cellpadding="0" width="100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class="cr-text color-2 editable" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;; color: #0f3579; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; -mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; padding: 5px 20px 10px 20px; " data-style="padding:inherit;color:inherit;" data-name="Text">
+                                          <!--#html name="description"#--><p>Fruchtig und frisch: Die Maracuja-Bowle mit Maracujanektar, Limette und Minze schmeckt nach Sonne und Urlaub – der perfekte Partydrink! 🍹</p><!--#/html#-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                  <table cellspacing="0" cellpadding="0" width="100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class="cr-text color-2 editable" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;; color: #0f3579; font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; -mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; padding: 10px 20px 10px 20px; " data-style="padding:inherit;color:inherit;" data-name="Button">
+                                          <!--#button text="Click me!"#-->
+<table class="cred-button" style="border-collapse: separate; line-height: 100%;" role="presentation" border="0" cellspacing="0" cellpadding="0" align="left">
+<tbody>
+<tr>
+<td style="border: none; border-radius: 15px; cursor: auto; padding: 7px 15px; background: #0f3579;" role="presentation" align="left" valign="middle" bgcolor="#0F3579"><!--#html name="url" mode="simple"#--><div><a style="color: #FFFFFF; ;;;color: #ffffff; display: inline-block; background: #0f3579; font-family: BrandonGrotesqueBold, Trebuchet MS, geneva, sans-serif; -mso-line-height-rule: exactly; font-size: 15px; font-weight: bold; line-height: 120%; margin: 0; text-decoration: none; text-transform: none; mso-padding-alt: 0px; border-radius: 15px;" href="https://www.diamant-zucker.de/alle-rezepte/getr%C3%A4nke-sirupe/alkoholhaltige-kaltgetr%C3%A4nke/maracuja-bowle" target="_blank" rel="noopener" data-resource="https://www.diamant-zucker.de/alle-rezepte/getränke-sirupe/alkoholhaltige-kaltgetränke/maracuja-bowle">Rezept ansehen</a></div><!--#/html#--></td>
+</tr>
+</tbody>
+</table><!--#/button#-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <!--[if mso]></td><![endif]-->
+
+                        <!--[if mso | IE]></td></tr></table><![endif]-->
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!--#/layout#--><!--#/loopitem#-->     <!--#loopitem#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;width: 100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="cr-text color-2" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;padding: 10px 20px;" data-style="padding:inherit;color:inherit;" data-name="Text"><!--#html#-->
+<h1 style="text-align: center;">Nicht verpassen!</h1>
+<!--#/html#--></td>
+</tr>
+</tbody>
+</table>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#/loopitem#-->  <!--#loopitem#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;width: 100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="cr-text color-2" style="color: #0F3579; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;padding: 10px 20px;" data-style="padding:inherit;color:inherit;" data-name="Text"><!--#html#-->
+<div style="text-align: center;" align="left">Närrische Aussichten: In Kürze fluten wir die Community mit lauter jecken Rezepten ... und einer exklusiven Verlosung, bei der du tolle Deko-Artikel für deine Karnevalsparty gewinnen kannst! <span style="letter-spacing: inherit; word-spacing: normal;">Es wird bunt – freu dich drauf! 🤩 </span></div>
+<!--#/html#--></td>
+</tr>
+</tbody>
+</table>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#/loopitem#--> <!--#loopitem#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;max-width: 600px; background-color: #ffffff; width: 100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="" style="margin: 0px;" data-style="padding:inherit;" data-name="Divider"><!--#divider padding="40px" width="85%" align="center" height="2px" color="#888888"#-->
+<table width="100%" class="cred-divider-container" cellpadding="0" cellspacing="0" border="0">
+<tbody>
+<tr>
+<td>
+<table class="cred-divider" border="0" cellpadding="0" cellspacing="0" width="85%" align="center">
+<tbody>
+<tr>
+<td class="cred-divider-spacer" style="font-size: 0px; line-height: 0px;" height="10"></td>
+</tr>
+<tr>
+<td class="cred-divider-line" valign="top" height="1" style="height: 1px; font-size: 0px; line-height: 0px; background: #ffffff;"><!--[if gte mso 15
+                                                  ]>&nbsp;<!
+                                                [endif]--></td>
+</tr>
+<tr>
+<td class="cred-divider-spacer" style="font-size: 0px; line-height: 0px;" height="10"></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!--#/divider#--></td>
+</tr>
+</tbody>
+</table>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#/loopitem#--> <!--#loopitem#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;max-width: 600px; background-color: #ffffff; width: 100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="" style="padding: 10px 20px;" data-style="padding:inherit;" data-name="Button"><!--#button text="Click me!"#-->
+<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse: separate; line-height: 100%;" class="cred-button">
+<tbody>
+<tr>
+<td align="center" bgcolor="#0F3579" role="presentation" style="border: none; border-radius: 17px; cursor: auto; padding: 10px 25px; background: #0f3579;" valign="middle"><a href="https://www.diamant-zucker.de/community/community-home" style="color: #FFFFFF; ;;;font-family: inherit; font-weight: bold; font-size: 15px; font-family: BrandonGrotesque, Trebuchet MS, geneva, san-serif; display: inline-block; background: #0f3579; line-height: 120%; margin: 0; text-decoration: none; text-transform: none; mso-padding-alt: 0px; border-radius: 17px;" target="_blank" rel="noopener">Ab in die Community</a></td>
+</tr>
+</tbody>
+</table>
+<!--#/button#--></td>
+</tr>
+</tbody>
+</table>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#/loopitem#--> <!--#loopitem#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;max-width: 600px; background-color: #ffffff; width: 100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="" style="margin: 0px;" data-style="padding:inherit;" data-name="Divider"><!--#divider padding="40px" width="85%" align="center" height="2px" color="#888888"#-->
+<table width="100%" class="cred-divider-container" cellpadding="0" cellspacing="0" border="0">
+<tbody>
+<tr>
+<td>
+<table class="cred-divider" border="0" cellpadding="0" cellspacing="0" width="85%" align="center">
+<tbody>
+<tr>
+<td class="cred-divider-spacer" style="font-size: 0px; line-height: 0px;" height="10"></td>
+</tr>
+<tr>
+<td class="cred-divider-line" valign="top" height="1" style="height: 1px; font-size: 0px; line-height: 0px; background: #ffffff;"><!--[if gte mso 15
+                                                  ]>&nbsp;<!
+                                                [endif]--></td>
+</tr>
+<tr>
+<td class="cred-divider-spacer" style="font-size: 0px; line-height: 0px;" height="10"></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!--#/divider#--></td>
+</tr>
+</tbody>
+</table>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#/loopitem#--> <!--#loopitem#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Outer Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;margin: 0px auto;">
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #FFFFFF; ;;;width: 100%;" class="cr-maxwidth bgcolor-2 editable" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="direction: ltr; font-size: 0px; text-align: center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]--> <!--[if mso]><td style="width: 33%; vertical-align: top"><![endif]-->
+<div class="cr-column-per-33 mj-outlook-group-fix" style="font-size: 0px; text-align: left; direction: ltr; display: inline-block; vertical-align: top; width: 100%;">
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align: top;" width="100%">
+<tbody>
+<tr>
+<td align="left" style="font-size: 0px; word-break: break-word;"><!--#stacks#--> <!--#stack-entry description="Image"#-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="editable" style="padding: 10px 5px 10px 5px;" data-style="padding:inherit;" data-name="Image"><!--#image nodesign="true"#-->
+<table cellpadding="0" cellspacing="0" style="width: 100%; border: 0px; padding: 0px; margin: 0px;">
+<tbody>
+<tr>
+<td align="center" style="text-align: center; line-height: 0px;"><a target="_blank" title="" style="color: #FFFFFF; ;;;pointer-events: none;"><img src="https://files.crsend.com/395000/395496/images/eddytor/m_15920566/c2b7d4b834fa635f95c5bd05df5c5516.png" width="188" style="display: inline; height: auto; width: 188px;" align="" height="188" /></a></td>
+</tr>
+</tbody>
+</table>
+<!--#/image#--></td>
+</tr>
+</tbody>
+</table>
+<!--#/stack-entry#--> <!--#/stacks#--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso]></td><![endif]--> <!--[if mso]><td style="width: 33%; vertical-align: top"><![endif]-->
+<div class="cr-column-per-33 mj-outlook-group-fix" style="font-size: 0px; text-align: left; direction: ltr; display: inline-block; vertical-align: top; width: 100%;">
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align: top;" width="100%">
+<tbody>
+<tr>
+<td align="left" style="font-size: 0px; word-break: break-word;"><!--#stacks#--> <!--#stack-entry description="Image"#-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="editable" style="padding: 10px 5px 10px 5px;" data-style="padding:inherit;" data-name="Image"><!--#image nodesign="true"#-->
+<table cellpadding="0" cellspacing="0" style="width: 100%; border: 0px; padding: 0px; margin: 0px;">
+<tbody>
+<tr>
+<td align="center" style="text-align: center; line-height: 0px;"><a target="_blank" title="" style="color: #FFFFFF; ;;;pointer-events: none;"><img src="https://files.crsend.com/395000/395496/images/eddytor/m_15920566/f9d7fce19abbe0ab4ec993ce8a11eef8.png" width="188" style="display: inline; height: auto; width: 188px;" align="" height="188" /></a></td>
+</tr>
+</tbody>
+</table>
+<!--#/image#--></td>
+</tr>
+</tbody>
+</table>
+<!--#/stack-entry#--> <!--#/stacks#--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso]></td><![endif]--> <!--[if mso]><td style="width: 33%; vertical-align: top"><![endif]-->
+<div class="cr-column-per-33 mj-outlook-group-fix" style="font-size: 0px; text-align: left; direction: ltr; display: inline-block; vertical-align: top; width: 100%;">
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align: top;" width="100%">
+<tbody>
+<tr>
+<td align="left" style="font-size: 0px; word-break: break-word;"><!--#stacks#--> <!--#stack-entry description="Image"#-->
+<table cellspacing="0" cellpadding="0" width="100%">
+<tbody>
+<tr>
+<td class="editable" style="padding: 10px 5px 10px 5px;" data-style="padding:inherit;" data-name="Image"><!--#image nodesign="true"#-->
+<table cellpadding="0" cellspacing="0" style="width: 100%; border: 0px; padding: 0px; margin: 0px;">
+<tbody>
+<tr>
+<td align="center" style="text-align: center; line-height: 0px;"><a target="_blank" title="" style="color: #FFFFFF; ;;;pointer-events: none;"><img src="https://files.crsend.com/395000/395496/images/eddytor/m_15920566/fd1fd46337e3df00202d6c422e3ab8db.png" width="188" style="display: inline; height: auto; width: 188px;" align="" height="188" /></a></td>
+</tr>
+</tbody>
+</table>
+<!--#/image#--></td>
+</tr>
+</tbody>
+</table>
+<!--#/stack-entry#--> <!--#/stacks#--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso]></td><![endif]--> <!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#/loopitem#-->   <!--#loopitem#--><table
+        border="0"
+        cellpadding="0"
+        cellspacing="0"
+        width="100%"
+        style="
+          background-color: #f1f5f7;
+          width: 100%;
+          table-layout: fixed;
+          -webkit-text-size-adjust: 100%;
+          -ms-text-size-adjust: 100%;
+        "
+        class="bgcolor-1"
+        data-style="background-color:inherit"
+        data-limit-to="background,background-color"
+        data-name="Container"
+      >
+        <tbody>
+          <tr>
+            <td style="font-size: 0px">
+              <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+              <div
+                class="cr-maxwidth"
+                style="max-width: 600px; margin: 0px auto"
+              >
+                <table
+                  align="center"
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  style="
+                    max-width: 600px;
+                    background-color: #ffffff;
+                    background-color: #0f3579;
+                    width: 100%;
+                  "
+                  class="cr-maxwidth bgcolor-2"
+                  data-style="background-color:inherit"
+                  data-limit-to="background,background-color"
+                  data-name="Container"
+                >
+                  <tbody>
+                    <tr>
+                      <td
+                        style="
+                          direction: ltr;
+                          font-size: 0px;
+                          text-align: center;
+                        "
+                      >
+                        <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td><![endif]-->
+                        <table cellspacing="0" cellpadding="0" width="100%">
+                          <tbody>
+                            <tr>
+                              <td
+                                class=" "
+                                data-name="Social"
+                                style="padding: 10px 20px"
+                                data-style="padding:inherit; "
+                                data-limit-to="padding"
+                              >
+                                <!--#social style="frameless" color="gray" order="twitter,facebook,instagram,youtube,linkedin,pinterest,xing,tiktok,whatsapp,mastodon,bluesky,threads,rss" facebook="DiamantZucker" instagram="diamant_zucker" youtube="DiamantZucker" pinterest="diamantzucker"#-->
+                                <table border="0" class="cred-social" cellpadding="0" cellspacing="0" width="100%">
+                                  <tbody>
+                                    <tr>
+                                      <td align="center" valign="top" class="cred-social-content">
+		<a href="https://facebook.com/DiamantZucker" data-link="DiamantZucker" data-social="facebook" target="_blank" style="color: #FFFFFF; ;;;display: inline-block; line-height: 0px;">
+			<img src="https://cloud-files.crsend.com/img/social/frameless/gray/facebook.png" width="42" style="border: 0; margin: 0; padding: 0; display: inline-block;" alt="Facebook Firmenname">
+		</a>
+		<a href="https://instagram.com/diamant_zucker" data-link="diamant_zucker" data-social="instagram" target="_blank" style="color: #FFFFFF; ;;;display: inline-block; line-height: 0px;">
+			<img src="https://cloud-files.crsend.com/img/social/frameless/gray/instagram.png" width="42" style="border: 0; margin: 0; padding: 0; display: inline-block;" alt="Instagram Nutzername">
+		</a>
+		<a href="https://youtube.com/DiamantZucker" data-link="DiamantZucker" data-social="youtube" target="_blank" style="color: #FFFFFF; ;;;display: inline-block; line-height: 0px;">
+			<img src="https://cloud-files.crsend.com/img/social/frameless/gray/youtube.png" width="42" style="border: 0; margin: 0; padding: 0; display: inline-block;" alt="Youtube Kanal">
+		</a>
+		<a href="https://pinterest.com/diamantzucker" data-link="diamantzucker" data-social="pinterest" target="_blank" style="color: #FFFFFF; ;;;display: inline-block; line-height: 0px;">
+			<img src="https://cloud-files.crsend.com/img/social/frameless/gray/pinterest.png" width="42" style="border: 0; margin: 0; padding: 0; display: inline-block;" alt="Pinterest Nutzername">
+		</a></td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                <!--#/social#-->
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <!--[if mso | IE]></td></tr></table><![endif]-->
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table><!--#/loopitem#-->  <!--#loopitem#--><table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table cellpadding="0" cellspacing="0" style="width: 100%; border: 0px; padding: 0px; margin: 0px; background-color: #f1f5f7;">
+<tbody>
+<tr>
+<td align="center" valign="top" style="background-color: #0f3579; padding: 0px;" data-style="background-color:#0F3579; border: 0px;" class="cr-container editable" data-name="Container"><!--[if (gte mso 9)|(IE)]><table align="center" border="0" cellspacing="0" cellpadding="0" width="600" gc-width-fix=".cr-maxwidth:max-width"><tr><td align="center" valign="top" width="600" gc-width-fix=".cr-maxwidth:max-width"><![endif]-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" class="cr-maxwidth editable" style="max-width: 600px; ;;;max-width: 640px; background-color: #0f3579 !important; border: inherit;" data-name="Inner container">
+<tbody>
+<tr>
+<td align="center" valign="top" style="font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 15px; line-height: 150%; ;;;font-family: BrandonGrotesque, Trebuchet MS, geneva, sans-serif; mso-line-height-rule: exactly; font-size: 11px; line-height: 15px; padding: 5px 0px; color: #ffffff;" class="cr-text">
+<div align="center">
+<div><span style="text-decoration: underline;"><a style="color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; text-decoration: underline;" href="https://www.diamant-zucker.de/service/kontakt" target="_blank" rel="noopener">Kontakt</a></span> | <span style="text-decoration: underline;"><a style="color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; text-decoration: underline;" href="https://www.diamant-zucker.de/global/impressum" target="_blank" rel="noopener">Impressum</a></span> | <span style="text-decoration: underline;"><a style="color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; ;;;color: #FFFFFF; text-decoration: underline;" href="https://www.pfeifer-langen.com/de/datenschutz/" target="_blank" rel="noopener">Datenschutz</a></span> | <!--#unsubscribe#--><a href="https://flow.cleverreach.com/fl/4dbc5d6d-98ef-415a-849f-61d842a78933/?pid=[USER_ID_SECURE]&mid=[MAILING_ID]&gid=[CTID]" target="_blank" rel="noopener" style="color: #FFFFFF; ;;;color: #FFFFFF; ;;;text-decoration: underline; color: #ffffff !important;"   >Newsletter abbestellen</a><!--#/unsubscribe#-->
+</div></div>
+</td>
+</tr>
+<tr></tr>
+<tr>
+<td align="center" valign="top" style="font-size: 11px; line-height: 15px; padding: 5px 0px;" class="cred_Bt">
+<div align="center"><!--#badget#--><!--#/badget#--></div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table><!--#/loopitem#-->                                   <!--#/loopitem#--> <!-- Weitere Stories gekachelt --> <!-- ------------------------------------------------------ --><!--#/loop#-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;">
+<table cellpadding="0" cellspacing="0" style="width: 100%; border: 0px; padding: 0px; margin: 0px; background-color: #f1f5f7;">
+<tbody>
+<tr>
+<td align="center" valign="top" style="background-color: #0f3579; padding: 0px;" data-style="background-color:#0F3579; border: 0px;" class="cr-container editable" data-name="Container"><!--[if (gte mso 9)|(IE)]><table align="center" border="0" cellspacing="0" cellpadding="0" width="600" gc-width-fix=".cr-maxwidth:max-width"><tr><td align="center" valign="top" width="600" gc-width-fix=".cr-maxwidth:max-width"><![endif]-->
+</td>
+</tr>
+</tbody>
+</table>
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; ;;;background-color: #F1F5F7; ;;;max-width: 600px; background-color: #f1f5f7; width: 100%;" class="cr-maxwidth bgcolor-1" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr></tr>
+</tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F5F7; ;;;background-color: #f1f5f7; width: 100%; table-layout: fixed; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;" class="bgcolor-1" data-style="background-color:inherit" data-limit-to="background,background-color" data-name="Container">
+<tbody>
+<tr>
+<td style="font-size: 0px;"><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="" width="600" gc-width-fix=".cr-maxwidth:max-width" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+<div class="cr-maxwidth" style="max-width: 600px; ;;;max-width: 600px; margin: 0px auto;"><br></div>
+<!--[if mso | IE]></td></tr></table><![endif]--></td>
+</tr>
+</tbody>
+</table>
+<!--#badget#--><!--#/badget#--></div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<img src="https://stats-eu2.crsend.com/stats/mc_[CLIENT_ID]_[MAILING_ID]_[USER_ID_SECURE].gif" border="0" alt="" height="1" width="1"><img src="http://news.diamant-zucker.com/op2/[CLIENT_ID]-[MAILING_ID]/[USER_AES]/logo.gif" border="0" alt="" height="1" width="1" style=""></body>
+</html>
