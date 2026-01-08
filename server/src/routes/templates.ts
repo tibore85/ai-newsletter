@@ -1,8 +1,10 @@
 import express, { Request, Response } from 'express';
 import { generateRequestSchema, compileRequestSchema } from '../validators/schemas.js';
 import { generateNewsletterTemplate } from '../services/aiService.js';
+import { generateTemplateContent } from '../services/templateContentService.js';
 import { compileMJML } from '../services/mjmlService.js';
-import type { GenerateRequest, CompileRequest } from '../../../shared/types.js';
+import { renderTemplate } from '../services/templateRenderer.js';
+import type { GenerateRequest, CompileRequest, TemplateDefinition } from '../../../shared/types.js';
 
 const router = express.Router();
 
@@ -13,8 +15,38 @@ router.post('/generate', async (req: Request, res: Response) => {
     
     console.log(`🤖 Generating newsletter with ${validatedData.aiProvider || 'default'} provider, model: ${validatedData.aiModel || 'default'}`);
     
-    // Generate MJML
-    const mjml = await generateNewsletterTemplate(validatedData as GenerateRequest);
+    let mjml: string;
+    
+    // Check if this is template-based or custom generation
+    if (validatedData.templateId && validatedData.templateData) {
+      // Template-based: Use provided template and data
+      console.log(`📋 Using template: ${validatedData.templateId}`);
+      const template = validatedData.templateData as TemplateDefinition;
+      
+      // If templateData has a baseMjml, use it; otherwise generate content with AI
+      if (template.baseMjml) {
+        // Use AI to generate missing content fields
+        const generatedContent = await generateTemplateContent(
+          validatedData as GenerateRequest,
+          template
+        );
+        
+        // Merge generated content with any user-provided data
+        const mergedData = {
+          ...generatedContent,
+          ...(validatedData.templateData as Record<string, any>),
+        };
+        
+        // Render the template
+        mjml = renderTemplate(template.baseMjml, mergedData);
+      } else {
+        throw new Error('Template baseMjml is required');
+      }
+    } else {
+      // Custom generation: AI creates full MJML from scratch
+      console.log(`✨ Custom AI generation`);
+      mjml = await generateNewsletterTemplate(validatedData as GenerateRequest);
+    }
     
     // Compile to HTML
     const compiled = compileMJML(mjml);

@@ -2,12 +2,13 @@ import { useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
 import { Button } from '../ui/button';
 import { useTemplateStore } from '../../store/templateStore';
+import { WireframePreview } from '../WireframePreview';
 import { Monitor, Smartphone } from 'lucide-react';
 
 type ViewMode = 'desktop' | 'mobile';
 
 export function PreviewPanel() {
-  const { html, errors, isGenerating } = useTemplateStore();
+  const { html, errors, isGenerating, selectedTemplate, showWireframe } = useTemplateStore();
   const [viewMode, setViewMode] = useState<ViewMode>('desktop');
 
   const widthClass = viewMode === 'desktop' ? 'max-w-[600px]' : 'max-w-[375px]';
@@ -16,28 +17,37 @@ export function PreviewPanel() {
     <Card className="w-full h-full flex flex-col">
       <CardHeader className="flex-shrink-0">
         <div className="flex items-center justify-between">
-          <CardTitle>Live Preview</CardTitle>
-          <div className="flex gap-2">
-            <Button
-              variant={viewMode === 'desktop' ? 'default' : 'outline'}
-              size="sm"
-              onClick={() => setViewMode('desktop')}
-            >
-              <Monitor className="w-4 h-4 mr-2" />
-              Desktop
-            </Button>
-            <Button
-              variant={viewMode === 'mobile' ? 'default' : 'outline'}
-              size="sm"
-              onClick={() => setViewMode('mobile')}
-            >
-              <Smartphone className="w-4 h-4 mr-2" />
-              Mobile
-            </Button>
-          </div>
+          <CardTitle>
+            {showWireframe && selectedTemplate ? 'Template Preview' : 'Live Preview'}
+          </CardTitle>
+          {!showWireframe && (
+            <div className="flex gap-2">
+              <Button
+                variant={viewMode === 'desktop' ? 'default' : 'outline'}
+                size="sm"
+                onClick={() => setViewMode('desktop')}
+              >
+                <Monitor className="w-4 h-4 mr-2" />
+                Desktop
+              </Button>
+              <Button
+                variant={viewMode === 'mobile' ? 'default' : 'outline'}
+                size="sm"
+                onClick={() => setViewMode('mobile')}
+              >
+                <Smartphone className="w-4 h-4 mr-2" />
+                Mobile
+              </Button>
+            </div>
+          )}
         </div>
       </CardHeader>
       <CardContent className="flex-1 overflow-auto p-6">
+        {/* Show wireframe when template is selected and no HTML yet */}
+        {showWireframe && selectedTemplate && !html && !isGenerating && (
+          <WireframePreview template={selectedTemplate} />
+        )}
+
         {isGenerating && (
           <div className="flex items-center justify-center h-full">
             <div className="text-center space-y-4">
@@ -58,7 +68,7 @@ export function PreviewPanel() {
           </div>
         )}
 
-        {!isGenerating && !html && errors.length === 0 && (
+        {!isGenerating && !html && errors.length === 0 && !showWireframe && (
           <div className="flex items-center justify-center h-full text-muted-foreground">
             <p>Generate a newsletter to see the preview</p>
           </div>

@@ -19,6 +19,27 @@ export interface BrandStyles {
   spacingDensity: SpacingDensity;
 }
 
+// Template types
+export interface TemplateDefinition {
+  id: string;
+  name: string;
+  description: string;
+  category: string;
+  thumbnail?: string;
+  wireframePreview: string; // SVG or HTML for wireframe
+  baseMjml: string; // Base MJML template
+  customizableFields: TemplateField[];
+}
+
+export interface TemplateField {
+  id: string;
+  label: string;
+  type: 'text' | 'textarea' | 'color' | 'image' | 'url' | 'select';
+  placeholder?: string;
+  defaultValue?: string;
+  options?: string[]; // For select type
+}
+
 export interface GenerateRequest {
   type: NewsletterType;
   prompt: string;
@@ -28,12 +49,16 @@ export interface GenerateRequest {
   contentLength?: 'short' | 'medium' | 'long';
   aiProvider?: 'openai' | 'grok' | 'gemini';
   aiModel?: string;
+  // Template-based generation
+  templateId?: string;
+  templateData?: Record<string, any>;
 }
 
 export interface GenerateResponse {
   mjml: string;
   html: string;
   sections?: string[];
+  errors?: string[];
 }
 
 export interface CompileRequest {

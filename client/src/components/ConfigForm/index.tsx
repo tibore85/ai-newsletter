@@ -1,13 +1,14 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../ui/card';
 import { Label } from '../ui/label';
-import { Input } from '../ui/input';
 import { Textarea } from '../ui/textarea';
 import { Select } from '../ui/select';
 import { Button } from '../ui/button';
-import type { GenerateRequest, NewsletterType, ButtonStyle, SpacingDensity } from '../../../../shared/types';
+import { TemplateFieldEditor } from '../TemplateFieldEditor';
+import type { GenerateRequest } from '../../../../shared/types';
 import { generateTemplate } from '../../services/api';
 import { useTemplateStore } from '../../store/templateStore';
+import { TEMPLATES } from '../../data/templates';
 
 type AIProvider = 'openai' | 'grok' | 'gemini';
 
@@ -27,7 +28,7 @@ const MODEL_OPTIONS: Record<AIProvider, Array<{ value: string; label: string; de
 };
 
 export function ConfigForm() {
-  const { setTemplate, setGenerating, setErrors } = useTemplateStore();
+  const { setTemplate, setGenerating, setErrors, selectedTemplate, setSelectedTemplate, templateData, updateTemplateField } = useTemplateStore();
   const [formData, setFormData] = useState<Partial<GenerateRequest>>({
     type: 'weekly',
     prompt: '',
@@ -49,6 +50,13 @@ export function ConfigForm() {
 
   const currentModels = MODEL_OPTIONS[formData.aiProvider as AIProvider] || MODEL_OPTIONS.gemini;
 
+  // Auto-select first template on mount
+  useEffect(() => {
+    if (!selectedTemplate && TEMPLATES.length > 0) {
+      setSelectedTemplate(TEMPLATES[0]);
+    }
+  }, [selectedTemplate, setSelectedTemplate]);
+
   const handleProviderChange = (provider: AIProvider) => {
     const defaultModel = MODEL_OPTIONS[provider][0].value;
     setFormData({ 
@@ -58,8 +66,20 @@ export function ConfigForm() {
     });
   };
 
+  const handleTemplateSelect = (templateId: string) => {
+    const template = TEMPLATES.find((t) => t.id === templateId);
+    if (template) {
+      setSelectedTemplate(template);
+    }
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    
+    if (!selectedTemplate) {
+      setErrors(['Please select a template']);
+      return;
+    }
     
     if (!formData.prompt || formData.prompt.length < 10) {
       setErrors(['Please provide a prompt with at least 10 characters']);
@@ -71,7 +91,13 @@ export function ConfigForm() {
     setErrors([]);
 
     try {
-      const response = await generateTemplate(formData as GenerateRequest);
+      const requestData: GenerateRequest = {
+        ...formData,
+        templateId: selectedTemplate.id,
+        templateData: { ...selectedTemplate, ...templateData },
+      } as GenerateRequest;
+      
+      const response = await generateTemplate(requestData);
       setTemplate(response);
     } catch (error) {
       setErrors([error instanceof Error ? error.message : 'Failed to generate template']);
@@ -84,13 +110,45 @@ export function ConfigForm() {
   return (
     <Card className="w-full">
       <CardHeader>
-        <CardTitle>Newsletter Configuration</CardTitle>
+        <CardTitle>Newsletter Template Builder</CardTitle>
         <CardDescription>
-          Define your newsletter type, brand styles, and content requirements
+          Choose a template and AI will generate professional content for you
         </CardDescription>
       </CardHeader>
       <CardContent>
         <form onSubmit={handleSubmit} className="space-y-6">
+          {/* Template Selection */}
+          <div className="space-y-4">
+            <Label className="text-base font-semibold">📋 Choose Template</Label>
+            <div className="grid grid-cols-1 gap-3">
+              {TEMPLATES.map((template) => (
+                <button
+                  key={template.id}
+                  type="button"
+                  onClick={() => handleTemplateSelect(template.id)}
+                  className={`p-4 rounded-lg border-2 text-left transition-all ${
+                    selectedTemplate?.id === template.id
+                      ? 'border-blue-500 bg-blue-50 shadow-md'
+                      : 'border-slate-200 bg-white hover:border-blue-300 hover:bg-slate-50'
+                  }`}
+                >
+                  <div className="flex items-start justify-between">
+                    <div className="flex-1">
+                      <h3 className="font-semibold text-slate-900">{template.name}</h3>
+                      <p className="text-sm text-slate-600 mt-1">{template.description}</p>
+                      <span className="inline-block mt-2 text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">
+                        {template.category}
+                      </span>
+                    </div>
+                    {selectedTemplate?.id === template.id && (
+                      <div className="ml-3 text-blue-500 text-xl">✓</div>
+                    )}
+                  </div>
+                </button>
+              ))}
+            </div>
+          </div>
+
           {/* AI Provider Selection */}
           <div className="space-y-4 p-4 bg-slate-50 rounded-lg border border-slate-200">
             <h3 className="text-sm font-semibold text-slate-700">AI Configuration</h3>
@@ -127,167 +185,45 @@ export function ConfigForm() {
             </div>
           </div>
 
-          {/* Newsletter Type */}
-          <div className="space-y-2">
-            <Label htmlFor="type">Newsletter Type</Label>
-            <Select
-              id="type"
-              value={formData.type}
-              onChange={(e) => setFormData({ ...formData, type: e.target.value as NewsletterType })}
-            >
-              <option value="weekly">Weekly / Monthly Newsletter</option>
-              <option value="product-update">Product Update</option>
-              <option value="announcement">Announcement</option>
-              <option value="promotional">Promotional / Marketing</option>
-              <option value="content-digest">Content Digest</option>
-              <option value="event-invitation">Event Invitation</option>
-              <option value="transactional">Transactional</option>
-            </Select>
-          </div>
-
           {/* Prompt */}
           <div className="space-y-2">
-            <Label htmlFor="prompt">Describe Your Newsletter *</Label>
+            <Label htmlFor="prompt">Describe your newsletter content *</Label>
             <Textarea
               id="prompt"
-              placeholder="Example: Create a clean weekly newsletter for a SaaS company announcing new features and blog posts..."
+              placeholder="Example: Create a Valentine's Day recipe newsletter with 3 romantic desserts, warm colors, and friendly tone..."
               value={formData.prompt}
               onChange={(e) => setFormData({ ...formData, prompt: e.target.value })}
               rows={4}
               required
             />
+            <p className="text-sm text-slate-600">
+              💡 AI will generate engaging content for all template fields based on your description
+            </p>
           </div>
 
-          {/* Brand Colors */}
-          <div className="grid grid-cols-2 gap-4">
-            <div className="space-y-2">
-              <Label htmlFor="primaryColor">Primary Color</Label>
-              <div className="flex gap-2">
-                <Input
-                  id="primaryColor"
-                  type="color"
-                  value={formData.brandStyles?.primaryColor}
-                  onChange={(e) =>
-                    setFormData({
-                      ...formData,
-                      brandStyles: { ...formData.brandStyles!, primaryColor: e.target.value },
-                    })
-                  }
-                  className="w-16 h-10 p-1"
-                />
-                <Input
-                  type="text"
-                  value={formData.brandStyles?.primaryColor}
-                  onChange={(e) =>
-                    setFormData({
-                      ...formData,
-                      brandStyles: { ...formData.brandStyles!, primaryColor: e.target.value },
-                    })
-                  }
-                  className="flex-1"
+          {/* AI Content Generation Info */}
+          <div className="bg-gradient-to-r from-purple-50 to-blue-50 border-2 border-purple-200 rounded-lg p-4">
+            <h3 className="text-sm font-semibold text-purple-900 mb-2">🤖 AI-Powered Content Generation</h3>
+            <p className="text-sm text-purple-800">
+              Click "Generate Newsletter" and AI will automatically create all content for your selected template.
+            </p>
+          </div>
+
+          {/* Optional: Manual Template Field Overrides */}
+          {selectedTemplate && (
+            <details className="space-y-4">
+              <summary className="cursor-pointer text-sm font-semibold text-slate-700 hover:text-slate-900">
+                ⚙️ Advanced: Manually override specific fields (optional)
+              </summary>
+              <div className="mt-4 p-4 bg-slate-50 rounded-lg border border-slate-200">
+                <TemplateFieldEditor
+                  fields={selectedTemplate.customizableFields}
+                  values={templateData}
+                  onChange={updateTemplateField}
                 />
               </div>
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="secondaryColor">Secondary Color</Label>
-              <div className="flex gap-2">
-                <Input
-                  id="secondaryColor"
-                  type="color"
-                  value={formData.brandStyles?.secondaryColor}
-                  onChange={(e) =>
-                    setFormData({
-                      ...formData,
-                      brandStyles: { ...formData.brandStyles!, secondaryColor: e.target.value },
-                    })
-                  }
-                  className="w-16 h-10 p-1"
-                />
-                <Input
-                  type="text"
-                  value={formData.brandStyles?.secondaryColor}
-                  onChange={(e) =>
-                    setFormData({
-                      ...formData,
-                      brandStyles: { ...formData.brandStyles!, secondaryColor: e.target.value },
-                    })
-                  }
-                  className="flex-1"
-                />
-              </div>
-            </div>
-          </div>
-
-          {/* Button Style & Spacing */}
-          <div className="grid grid-cols-2 gap-4">
-            <div className="space-y-2">
-              <Label htmlFor="buttonStyle">Button Style</Label>
-              <Select
-                id="buttonStyle"
-                value={formData.brandStyles?.buttonStyle}
-                onChange={(e) =>
-                  setFormData({
-                    ...formData,
-                    brandStyles: { ...formData.brandStyles!, buttonStyle: e.target.value as ButtonStyle },
-                  })
-                }
-              >
-                <option value="rounded">Rounded</option>
-                <option value="square">Square</option>
-              </Select>
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="spacing">Spacing Density</Label>
-              <Select
-                id="spacing"
-                value={formData.brandStyles?.spacingDensity}
-                onChange={(e) =>
-                  setFormData({
-                    ...formData,
-                    brandStyles: { ...formData.brandStyles!, spacingDensity: e.target.value as SpacingDensity },
-                  })
-                }
-              >
-                <option value="compact">Compact</option>
-                <option value="normal">Normal</option>
-                <option value="spacious">Spacious</option>
-              </Select>
-            </div>
-          </div>
-
-          {/* Optional Fields */}
-          <div className="space-y-2">
-            <Label htmlFor="tone">Tone (optional)</Label>
-            <Input
-              id="tone"
-              placeholder="e.g., Professional, Friendly, Casual"
-              value={formData.tone}
-              onChange={(e) => setFormData({ ...formData, tone: e.target.value })}
-            />
-          </div>
-
-          <div className="space-y-2">
-            <Label htmlFor="audience">Target Audience (optional)</Label>
-            <Input
-              id="audience"
-              placeholder="e.g., Existing customers, New subscribers"
-              value={formData.audience}
-              onChange={(e) => setFormData({ ...formData, audience: e.target.value })}
-            />
-          </div>
-
-          <div className="space-y-2">
-            <Label htmlFor="contentLength">Content Length</Label>
-            <Select
-              id="contentLength"
-              value={formData.contentLength}
-              onChange={(e) => setFormData({ ...formData, contentLength: e.target.value as 'short' | 'medium' | 'long' })}
-            >
-              <option value="short">Short</option>
-              <option value="medium">Medium</option>
-              <option value="long">Long</option>
-            </Select>
-          </div>
+            </details>
+          )}
 
           <Button type="submit" className="w-full" disabled={isLoading}>
             {isLoading ? 'Generating...' : 'Generate Newsletter'}

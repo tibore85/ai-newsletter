@@ -24,6 +24,10 @@ export const generateRequestSchema = z.object({
   tone: z.string().optional(),
   audience: z.string().optional(),
   contentLength: z.enum(['short', 'medium', 'long']).optional(),
+  aiProvider: z.enum(['openai', 'grok', 'gemini']).optional(),
+  aiModel: z.string().optional(),
+  templateId: z.string().optional(),
+  templateData: z.any().optional(), // Template definition or field overrides
 });
 
 export const compileRequestSchema = z.object({

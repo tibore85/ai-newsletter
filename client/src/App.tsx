@@ -13,7 +13,7 @@ function App() {
             AI Newsletter Builder
           </h1>
           <p className="text-slate-600">
-            Generate production-ready MJML newsletter templates with AI
+            Choose a professional template and let AI generate your content
           </p>
         </header>
 
