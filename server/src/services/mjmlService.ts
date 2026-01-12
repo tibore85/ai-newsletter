@@ -12,7 +12,7 @@ export function compileMJML(mjmlString: string): CompileResult {
       minify: false,
     });
 
-    const errors = result.errors.map((err) => err.message);
+    const errors = result.errors.map((err: any) => err.message);
     
     return {
       html: result.html,

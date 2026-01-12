@@ -4,6 +4,8 @@ import { generateNewsletterTemplate } from '../services/aiService.js';
 import { generateTemplateContent } from '../services/templateContentService.js';
 import { compileMJML } from '../services/mjmlService.js';
 import { renderTemplate } from '../services/templateRenderer.js';
+import { getLatestRecipes } from '../services/rssFeedService.js';
+import { generateDiamantZuckerNewsletter } from '../services/diamantNewsletterService.js';
 import type { GenerateRequest, CompileRequest, TemplateDefinition } from '../../../shared/types.js';
 
 const router = express.Router();
@@ -71,6 +73,43 @@ router.post('/generate', async (req: Request, res: Response) => {
         error: error instanceof Error ? error.message : 'Failed to generate template' 
       });
     }
+  }
+});
+
+// New endpoint for Diamant Zucker RSS-based newsletter
+router.post('/generate-diamant', async (req: Request, res: Response) => {
+  try {
+    console.log('📰 Generating Diamant Zucker newsletter from RSS feeds');
+    
+    // Fetch latest recipes from both RSS feeds
+    const { publicRecipes, communityRecipes } = await getLatestRecipes();
+    
+    console.log(`✓ Fetched ${publicRecipes.length} public recipes and ${communityRecipes.length} community recipes`);
+    
+    // Generate MJML with hardcoded template
+    const mjml = generateDiamantZuckerNewsletter(publicRecipes, communityRecipes);
+    
+    // Compile to HTML
+    const compiled = compileMJML(mjml);
+    
+    if (compiled.errors.length > 0) {
+      console.warn('MJML compilation warnings:', compiled.errors);
+    }
+    
+    res.json({
+      mjml,
+      html: compiled.html,
+      errors: compiled.errors,
+      recipes: {
+        public: publicRecipes,
+        community: communityRecipes,
+      },
+    });
+  } catch (error) {
+    console.error('Diamant newsletter generation error:', error);
+    res.status(500).json({ 
+      error: error instanceof Error ? error.message : 'Failed to generate Diamant newsletter' 
+    });
   }
 });
 

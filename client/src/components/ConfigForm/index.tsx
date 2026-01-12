@@ -6,7 +6,7 @@ import { Select } from '../ui/select';
 import { Button } from '../ui/button';
 import { TemplateFieldEditor } from '../TemplateFieldEditor';
 import type { GenerateRequest } from '../../../../shared/types';
-import { generateTemplate } from '../../services/api';
+import { generateTemplate, generateDiamantNewsletter } from '../../services/api';
 import { useTemplateStore } from '../../store/templateStore';
 import { TEMPLATES } from '../../data/templates';
 
@@ -107,6 +107,23 @@ export function ConfigForm() {
     }
   };
 
+  const handleDiamantNewsletter = async () => {
+    setIsLoading(true);
+    setGenerating(true);
+    setErrors([]);
+    setSelectedTemplate(null);
+
+    try {
+      const response = await generateDiamantNewsletter();
+      setTemplate(response);
+    } catch (error) {
+      setErrors([error instanceof Error ? error.message : 'Failed to generate Diamant newsletter']);
+    } finally {
+      setIsLoading(false);
+      setGenerating(false);
+    }
+  };
+
   return (
     <Card className="w-full">
       <CardHeader>
@@ -116,6 +133,31 @@ export function ConfigForm() {
         </CardDescription>
       </CardHeader>
       <CardContent>
+        {/* Quick Generate Button for Diamant Newsletter */}
+        <div className="mb-6 p-4 bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-200 rounded-lg">
+          <h3 className="text-sm font-semibold text-blue-900 mb-2">🚀 Quick Generate: Diamant Zucker Newsletter</h3>
+          <p className="text-sm text-blue-800 mb-3">
+            Generate a ready-to-send newsletter with latest recipes from RSS feeds (no configuration needed)
+          </p>
+          <Button 
+            type="button" 
+            onClick={handleDiamantNewsletter} 
+            disabled={isLoading}
+            className="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700"
+          >
+            {isLoading ? 'Generating...' : '✨ Generate Diamant Newsletter Now'}
+          </Button>
+        </div>
+
+        <div className="relative my-6">
+          <div className="absolute inset-0 flex items-center">
+            <div className="w-full border-t border-slate-300"></div>
+          </div>
+          <div className="relative flex justify-center text-sm">
+            <span className="px-2 bg-white text-slate-500">or customize with AI</span>
+          </div>
+        </div>
+
         <form onSubmit={handleSubmit} className="space-y-6">
           {/* Template Selection */}
           <div className="space-y-4">
